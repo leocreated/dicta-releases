@@ -5,9 +5,21 @@
     <description>Updates for Dicta</description>
     <language>en</language>
     <item>
-      <title>Version 2.9 (Beta)</title>
+      <title>Version 2.10 (Beta)</title>
       <sparkle:channel>beta</sparkle:channel>
-      <description><![CDATA[Dicta 2.9 beta is ready. <a href="https://github.com/leocreated/dicta-releases/releases/tag/mac-v2.9">See what's new</a>.]]></description>
+      <description><![CDATA[Dicta 2.10 beta is ready. <a href="https://github.com/leocreated/dicta-releases/releases/tag/mac-v2.10">See what's new</a>.]]></description>
+      <pubDate>Tue, 22 Dec 2026 23:51:01 -0500</pubDate>
+      <sparkle:version>23</sparkle:version>
+      <sparkle:shortVersionString>2.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/leocreated/dicta-releases/releases/download/mac-v2.10/Dicta-2.10.zip"
+                 sparkle:edSignature="nsb937exN5AeG5B1LVocIft5EnSPnOM4iXtHhRVhwqWLHjXfZBHD3N+ldHLGvOBr7qCt5hdB/F1/MKVJ6OWaAA=="
+                 length="10214054"
+                 type="application/octet-stream" />
+    </item>
+    <item>
+      <title>Version 2.9</title>
+      <description><![CDATA[Dicta 2.9 is ready. <a href="https://github.com/leocreated/dicta-releases/releases/tag/mac-v2.9">See what's new</a>.]]></description>
       <pubDate>Thu, 10 Dec 2026 05:06:01 -0500</pubDate>
       <sparkle:version>22</sparkle:version>
       <sparkle:shortVersionString>2.9</sparkle:shortVersionString>
