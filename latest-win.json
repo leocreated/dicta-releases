@@ -1,11 +1,11 @@
 {
-    "version":  "0.5.13",
-    "notes":  "## 0.5.13\n\n- Dicta pastes normally after you copy text from the new Discord app or Zed, instead of typing letter by letter. Your copied text goes back on the clipboard afterward.\n- Dicta listens across splits in long Parakeet dictations to catch stray periods, capitals, and words misheard at the split. Word substitutions are limited to common homophones such as “your” and “you’re.”\n- Choose Claude Code on this PC for meeting summaries and questions in Meetings settings.\n- Dicta keeps the last sound in a dictation when converting microphone audio, including when you transcribe a saved recording again.\n- Dicta applies saved replacements faster, especially when opening long meeting transcripts.\n- Dicta reuses audio it converted while you spoke and skips checking for pauses when a recording is too short to split.\n- New Windows installations can download the current Parakeet speech model again.",
-    "pub_date":  "2026-12-23T04:32:10Z",
+    "version":  "0.5.14",
+    "notes":  "## 0.5.14\n\n- Dicta pastes your words while a copy from File Explorer is on the clipboard and restores the file copy afterward.\n- In the Contrast theme, the setup wizard shows an outline around Start with Windows when it is off.\n\n- Left-clicking the tray icon opens the same menu as right-clicking. The menu now includes History and a cleanup choice, with the same names as Settings: None, Tidy up or Rewrite.\n- In the Contrast theme, the Pause switch in the tray menu can now be seen when it is off.\n- Open What\u0027s new in About \u0026 help to read the changes in this update and the previous two.",
+    "pub_date":  "2026-12-27T07:04:24Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQ1MrWVV1NHBldDh6dmYwU3FyWVBhbVo4M1dIdmNYc0EyTHNEUlpHaUdnc1dpOXRTN1hQNHVkU0M0WllLVHZRbHNoeUk5TnZDTkErY1hoU2ZOZHRaRSszYzdncDZyVkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDAwMzI5CWZpbGU6RGljdGFfMC41LjEzX3g2NC1zZXR1cC5leGUKaDlmaFRxZEJCZTBCMDhjdENEUnFoelRveXFrNmplOVc0OGlvN0Z1NEZhT3Y1QVUyRkZEcldWLzlZMUtkYzgxMkc4WktLMDZRRERHQmc2VWo0OG9GQUE9PQo=",
-                                             "url":  "https://github.com/leocreated/dicta-releases/releases/download/win-v0.5.13/Dicta_0.5.13_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQ1MrWVV1NHBldCtIb0wwMDZ0WC83eHp3dkVxOWdGQ29uTW1rSmRvZUdPRzhqYWF2SHBBVnpJdlRLcE5tMTM1MVlWcEhQVnpCOUkyU1kycFVoK0ZuUjNQelczUVNOQUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzU1MDYzCWZpbGU6RGljdGFfMC41LjE0X3g2NC1zZXR1cC5leGUKYTVOTnhheThSVW9MLzIvWGpLdEcyODliZFh1bFhCa1ZkRU9EVSs3cHdnZis3NFVndUhRd1NJSnRyY21PbHdSblQ4a2QxVktIdVZzSUJ1V3p0WHovQnc9PQo=",
+                                             "url":  "https://github.com/leocreated/dicta-releases/releases/download/win-v0.5.14/Dicta_0.5.14_x64-setup.exe"
                                          }
                   }
 }
