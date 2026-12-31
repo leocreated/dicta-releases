@@ -5,6 +5,19 @@
     <description>Updates for Dicta</description>
     <language>en</language>
     <item>
+      <title>Version 2.11 (Beta)</title>
+      <sparkle:channel>beta</sparkle:channel>
+      <description><![CDATA[Dicta 2.11 beta is ready. <a href="https://github.com/leocreated/dicta-releases/releases/tag/mac-v2.11">See what's new</a>.]]></description>
+      <pubDate>Thu, 31 Dec 2026 11:56:53 -0500</pubDate>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>2.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/leocreated/dicta-releases/releases/download/mac-v2.11/Dicta-2.11.zip"
+                 sparkle:edSignature="47eUEMtv8TTzBGLuM8p7bRRWP7L01MmZE48pbkGHXKW2fTJdRhLZMau6gJAbdNVXoPCIJA2oLfIS/fPDjyjDDw=="
+                 length="11218120"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 2.10 (Beta)</title>
       <sparkle:channel>beta</sparkle:channel>
       <description><![CDATA[Dicta 2.10 beta is ready. <a href="https://github.com/leocreated/dicta-releases/releases/tag/mac-v2.10">See what's new</a>.]]></description>
